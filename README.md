@@ -17,7 +17,7 @@
 - [awesome-os-llm](https://github.com/townie/awesome-os-llm) — Broader open-source LLM ecosystem reference.
 - [Abliterated LLM API on MuAPI](https://muapi.ai/abliterated-llm-api) — Access MuAPI's hosted abliterated and low-refusal LLM endpoints through one API.
 - [NSFW-AI-API](https://github.com/Anil-matcha/NSFW-AI-API) — NSFW detection and moderation for text and images, to screen prompts and outputs
-- [Morse](https://trymorse.ai/inference) — Private, OpenAI-compatible API (`https://inference.trymorse.ai/v1`) for 80+ open-weight models, each served under zero data retention, including uncensored and abliterated routes such as GLM 5.3 Uncensored, DeepSeek V4.1 Flash Uncensored, Qwen3.8 27B Uncensored and Gemma 4 26B A4B Uncensored; pay-as-you-go per token, with exact model IDs in the public `/v1/models` catalog (affiliated listing).
+- [Morse](https://trymorse.ai/inference?src=gh-awesome-uncensored-llms) — Private, OpenAI-compatible API (`https://inference.trymorse.ai/v1`) for 80+ open-weight models, each served under zero data retention, including uncensored and abliterated routes such as GLM 5.3 Uncensored, DeepSeek V4.1 Flash Uncensored, Qwen3.8 27B Uncensored and Gemma 4 26B A4B Uncensored; pay-as-you-go per token, with exact model IDs in the public `/v1/models` catalog (affiliated listing).
 
 ## Contents
 
