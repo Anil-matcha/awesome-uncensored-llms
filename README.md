@@ -87,6 +87,25 @@ Muapi currently exposes the following deployed endpoint aliases. The names ident
 
 These aliases may overlap with existing “uncensored” or creative fine-tune entries in family, but they are kept separate because the endpoint names claim different modifications or serving routes. Do not merge them until equivalence is established. The Muapi endpoint slugs are included to identify the deployed routes; consult the [Abliterated LLM API page](https://muapi.ai/abliterated-llm-api) for current access details.
 
+### Other hosted providers: Orrevan (checked 2026-12-11)
+
+[Orrevan](https://orrevan.com) is an operator-run, pay-as-you-go hosted service with an OpenAI-compatible API (base URL `https://orrevan.com/api/v1`; setup guide: [orrevan.com/setup](https://orrevan.com/setup)). The model IDs, availability and per-token prices below come from its public [models endpoint](https://orrevan.com/api/v1/models), read on 2026-12-11; prices are USD per 1M tokens (input / output). Orrevan is billed per token with no subscription required. Its [terms](https://orrevan.com/terms) and [privacy policy](https://orrevan.com/privacy) are public; it states that it does not train on user data and does not store API request content, and that inference is processed by third-party providers.
+
+| Model / variant | Family or base | Orrevan model ID | Price in / out | Status / focus |
+| --- | --- | --- | --- | --- |
+| Abliterated Model | Not stated | `orrevan/abliterated-model` | $1.5 / $4.5 | Hosted variant; modification method and behavior to verify. |
+| DeepSeek V4.1 Flash Uncensored | DeepSeek V4.1 Flash | `orrevan/deepseek-v4.1-flash-unc` | $0.6 / $2.1 | Hosted variant; modification method and behavior to verify. Default model. 1M context. |
+| GLM 5.3 Flash Uncensored | GLM 5.3 Flash | `orrevan/glm53-flash-unc` | $0.2143 / $1 | Hosted variant; modification method and behavior to verify. |
+| MiMo V2.6 Flash Uncensored | MiMo V2.6 Flash | `orrevan/mimo-v26-flash-unc` | $0.6936 / $2.2498 | Hosted variant; modification method and behavior to verify. |
+| Qwen3.8 27B Obliterated | Qwen 3.8 27B | `orrevan/qwen38-obl` | $0.315 / $2.205 | Hosted variant; modification method and behavior to verify. |
+| Qwen3.8 27B Uncensored | Qwen 3.8 27B | `orrevan/qwen38-unc` | $0.733 / $3.255 | Hosted variant; modification method and behavior to verify. |
+| MiMo V2.6 Flash Abliterated | MiMo V2.6 Flash | `orrevan/mimo-v26-flash-abl` | $0.75 / $2.25 | Hosted variant; modification method and behavior to verify. |
+| Qwen4 35B Uncensored Fast | Qwen4 35B | `orrevan/qwen4-35b-unc` | $0.2444 / $1.4785 | Hosted variant; modification method and behavior to verify. 1M context. |
+| Kimi K3.1 Pro Abliterated | Kimi K3.1 Pro | `orrevan/kimi-k3.1-pro-abl` | $4.5 / $12 | Hosted variant; modification method and behavior to verify. |
+| GLM 5.3 Abliterated | GLM 5.3 | `orrevan/glm53-abl` | $2.25 / $4.5 | Hosted variant; modification method and behavior to verify. |
+
+Base families are taken from the model names Orrevan publishes. Weight provenance, modification method (fine-tune vs. refusal-direction ablation), license and base-model terms are **To verify**, and no reproducible low-refusal evaluation is linked here. Orrevan itself notes that not every model is equally unfiltered. Contributor disclosure: this entry was submitted by Orrevan's developer.
+
 ### Important provenance note
 
 Several recent hosted names in the table do not have a linked public derivative model card in this catalog. Their base-family links are not proof of the derivative's provenance, license, or behavior. Keep them marked as hosted/community-reported until a direct source and reproducible evaluation are available. Do not infer a model's local weights from an API name.
