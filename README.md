@@ -17,6 +17,7 @@
 - [awesome-os-llm](https://github.com/townie/awesome-os-llm) — Broader open-source LLM ecosystem reference.
 - [Abliterated LLM API on MuAPI](https://muapi.ai/abliterated-llm-api) — Access MuAPI's hosted abliterated and low-refusal LLM endpoints through one API.
 - [NSFW-AI-API](https://github.com/Anil-matcha/NSFW-AI-API) — NSFW detection and moderation for text and images, to screen prompts and outputs
+- [HYPSINOIA](https://api.hypsinoia.com) — Pay-as-you-go OpenAI / Anthropic / Responses API gateway hosting 1M abliterated routes (`deepseek-v4.1-flash-abliterated`, `glm-5.3-flash-abliterated`, `kimi-k3.1-pro-abliterated`), with public live catalog at `/api/pricing` and `/llms-full.txt`.
 
 ## Contents
 
