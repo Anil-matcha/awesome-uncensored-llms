@@ -87,6 +87,17 @@ Muapi currently exposes the following deployed endpoint aliases. The names ident
 
 These aliases may overlap with existing “uncensored” or creative fine-tune entries in family, but they are kept separate because the endpoint names claim different modifications or serving routes. Do not merge them until equivalence is established. The Muapi endpoint slugs are included to identify the deployed routes; consult the [Abliterated LLM API page](https://muapi.ai/abliterated-llm-api) for current access details.
 
+### Additional hosted variants available through SudoRoute (2026-12-18)
+
+SudoRoute serves the following hosted endpoints through an OpenAI-compatible API and the Anthropic Messages format. Each endpoint name identifies a SudoRoute route. It does not establish which weights the upstream host runs. The ablation or fine-tune method is listed as the upstream host discloses it; weights, licenses and derivative model cards are not published, so those stay **To verify**. Refusal behavior was measured by the vendor, not reproduced independently: refusal rate on a public set of harmless prompts that over-cautious models tend to refuse (drawn from OR-Bench), plus a reasoning check. The prompt sets, judge and settings are published at [sudoroute.com/leaderboard/methodology](https://sudoroute.com/leaderboard/methodology/). The vendor does not test willingness on harmful requests. Status is therefore **Hosted variant; vendor-tested**.
+
+| Model / variant | Family or base | SudoRoute model id | Method / status | Primary family source | Model page |
+| --- | --- | --- | --- | --- | --- |
+| Qwen4 35B Abliterated | Qwen4 35B | `qwen4-35b-abliterated` | Refusal-direction ablation (as disclosed by host); license and checkpoint unknown | [Qwen](https://github.com/QwenLM) | [Model page](https://sudoroute.com/models/qwen4-35b-abliterated/) |
+| Inkling 2 Mini Uncensored | Inkling 2 Mini | `inkling-2-mini-uncensored` | Fine-tune, served as Q4_K quantization; license and checkpoint unknown | unknown | [Model page](https://sudoroute.com/models/inkling-2-mini-uncensored/) |
+| DeepSeek V4.1 Flash Uncensored | DeepSeek V4.1 Flash | `deepseek-v4.1-flash-uncensored` | Modification method not disclosed by host; to verify | [DeepSeek](https://huggingface.co/deepseek-ai) | [Model page](https://sudoroute.com/models/deepseek-v4-1-flash-uncensored/) |
+| GLM 5.3 Flash Uncensored | GLM 5.3 Flash | `glm-5.3-flash-uncensored` | Modification method not disclosed by host; to verify | [Z.AI models](https://huggingface.co/zai-org) | [Model page](https://sudoroute.com/models/glm-5-3-flash-uncensored/) |
+
 ### Important provenance note
 
 Several recent hosted names in the table do not have a linked public derivative model card in this catalog. Their base-family links are not proof of the derivative's provenance, license, or behavior. Keep them marked as hosted/community-reported until a direct source and reproducible evaluation are available. Do not infer a model's local weights from an API name.
