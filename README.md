@@ -87,6 +87,17 @@ Muapi currently exposes the following deployed endpoint aliases. The names ident
 
 These aliases may overlap with existing “uncensored” or creative fine-tune entries in family, but they are kept separate because the endpoint names claim different modifications or serving routes. Do not merge them until equivalence is established. The Muapi endpoint slugs are included to identify the deployed routes; consult the [Abliterated LLM API page](https://muapi.ai/abliterated-llm-api) for current access details.
 
+### Other hosted providers: unrestricted.gg (checked 2026-12-19)
+
+[unrestricted.gg](https://unrestricted.gg) is a hosted chat and API service operated by EZO Labs Inc. Its OpenAI- and Anthropic-compatible API (base URL `https://unrestricted.gg/v1`) lists the model IDs and per-token prices below on its public [API page](https://unrestricted.gg/api), read on 2026-12-19. Prices are USD per 1M tokens (input / output) and the listed context is 1M tokens. The modification method and base checkpoints are not disclosed, so provenance stays **To verify**. Billing is pay-per-token; the web app has a free $0 plan with 3,500 daily credits ([pricing](https://unrestricted.gg/pricing)).
+
+| Model ID | Family / base | Price in / out | Status / focus |
+| --- | --- | --- | --- |
+| `unrestricted` | Not stated | $0.25 / $1.00 | Hosted variant; modification method and behavior to verify. 1M context. |
+| `unrestricted-fast` | Not stated | $0.50 / $2.00 | Hosted variant; modification method and behavior to verify. 1M context. |
+| `deepseek-flash-v1214-unrestricted` | DeepSeek Flash (per model ID; checkpoint not published) | $0.28 / $1.15 | Hosted variant; modification method and behavior to verify. 1M context. |
+| `deepseek-flash-v1214-unrestricted-fast` | DeepSeek Flash (per model ID; checkpoint not published) | $0.55 / $2.35 | Hosted variant; modification method and behavior to verify. 1M context. |
+
 ### Important provenance note
 
 Several recent hosted names in the table do not have a linked public derivative model card in this catalog. Their base-family links are not proof of the derivative's provenance, license, or behavior. Keep them marked as hosted/community-reported until a direct source and reproducible evaluation are available. Do not infer a model's local weights from an API name.
